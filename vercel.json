@@ -16,6 +16,26 @@
   ],
   "redirects": [
     {
+      "source": "/dms-linkedin",
+      "destination": "/novedades/dia-mundial-sida-2026?utm_source=linkedin&utm_medium=social&utm_campaign=dms2026",
+      "permanent": false
+    },
+    {
+      "source": "/dms-facebook",
+      "destination": "/novedades/dia-mundial-sida-2026?utm_source=facebook&utm_medium=social&utm_campaign=dms2026",
+      "permanent": false
+    },
+    {
+      "source": "/dms-instagram",
+      "destination": "/novedades/dia-mundial-sida-2026?utm_source=instagram&utm_medium=social&utm_campaign=dms2026",
+      "permanent": false
+    },
+    {
+      "source": "/dms-correo",
+      "destination": "/novedades/dia-mundial-sida-2026?utm_source=correo&utm_medium=email&utm_campaign=dms2026",
+      "permanent": false
+    },
+    {
       "source": "/pc-linkedin",
       "destination": "/novedades/prevencion-combinada?utm_source=linkedin&utm_medium=social&utm_campaign=prevencion-combinada",
       "permanent": false

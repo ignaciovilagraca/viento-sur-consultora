@@ -4,6 +4,13 @@
 // destacado es opcional: la frase que muestra el recuadro de la portada (si falta, usa el resumen).
 export const novedades = [
   {
+    fecha: '2026-11-30',
+    titulo: 'Acceso al VIH: el testeo como puerta de entrada al tratamiento y a la prevención',
+    resumen: 'En Argentina casi la mitad de los diagnósticos de VIH llega tarde. El acceso empieza en el testeo, puerta de entrada al tratamiento y a la prevención.',
+    enlace: '/novedades/dia-mundial-sida-2026',
+    destacado: 'Casi la mitad de los diagnósticos de VIH en Argentina llega tarde. El acceso empieza en el testeo.',
+  },
+  {
     fecha: '2026-11-25',
     titulo: 'América Latina financia su respuesta al VIH, pero no le alcanza para frenar las nuevas infecciones',
     resumen: 'La región paga el 96% de su respuesta al VIH y aun así las nuevas infecciones crecen. El informe 2026 de ONUSIDA señala dónde mirar: prevención y vinculación.',
