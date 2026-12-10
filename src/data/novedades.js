@@ -4,6 +4,13 @@
 // destacado es opcional: la frase que muestra el recuadro de la portada (si falta, usa el resumen).
 export const novedades = [
   {
+    fecha: '2026-12-10',
+    titulo: 'PrEP como política pública en América Latina: cómo incorporar el lenacapavir',
+    resumen: 'La OMS recomienda el lenacapavir inyectable semestral como PrEP. Qué implica para los programas de la región y cómo acceder a través de la OPS.',
+    enlace: '/novedades/prep-lenacapavir',
+    destacado: 'Una PrEP inyectable cada seis meses: qué tienen que decidir los programas para que llegue a quienes más la necesitan.',
+  },
+  {
     fecha: '2026-11-30',
     titulo: 'Acceso al VIH: el testeo como puerta de entrada al tratamiento y a la prevención',
     resumen: 'En Argentina casi la mitad de los diagnósticos de VIH llega tarde. El acceso empieza en el testeo, puerta de entrada al tratamiento y a la prevención.',
