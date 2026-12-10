@@ -1408,3 +1408,12 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
   .ultima-nota { margin-top: 32px; padding: 18px 20px; }
   .ultima-nota__titulo { font-size: 22px; }
 }
+
+/* Recuadro de la última nota con imagen */
+.ultima-nota--imagen { max-width: 620px; padding: 0; overflow: hidden; }
+.ultima-nota__img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; }
+.ultima-nota__cuerpo { display: block; padding: 20px 28px 22px; }
+@media (max-width: 768px) {
+  .ultima-nota__cuerpo { padding: 16px 20px 18px; }
+}
+.ultima-nota--imagen .ultima-nota__titulo { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
