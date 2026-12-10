@@ -74,6 +74,26 @@
       "source": "/onu-correo",
       "destination": "/novedades/informe-onusida-2026?utm_source=correo&utm_medium=email&utm_campaign=informe-onusida-2026",
       "permanent": false
+    },
+    {
+      "source": "/len-linkedin",
+      "destination": "/novedades/prep-lenacapavir?utm_source=linkedin&utm_medium=social&utm_campaign=prep-lenacapavir",
+      "permanent": false
+    },
+    {
+      "source": "/len-facebook",
+      "destination": "/novedades/prep-lenacapavir?utm_source=facebook&utm_medium=social&utm_campaign=prep-lenacapavir",
+      "permanent": false
+    },
+    {
+      "source": "/len-instagram",
+      "destination": "/novedades/prep-lenacapavir?utm_source=instagram&utm_medium=social&utm_campaign=prep-lenacapavir",
+      "permanent": false
+    },
+    {
+      "source": "/len-correo",
+      "destination": "/novedades/prep-lenacapavir?utm_source=correo&utm_medium=email&utm_campaign=prep-lenacapavir",
+      "permanent": false
     }
   ]
 }
