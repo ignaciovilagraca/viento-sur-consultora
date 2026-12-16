@@ -94,6 +94,26 @@
       "source": "/len-correo",
       "destination": "/novedades/prep-lenacapavir?utm_source=correo&utm_medium=email&utm_campaign=prep-lenacapavir",
       "permanent": false
+    },
+    {
+      "source": "/vih25-linkedin",
+      "destination": "/novedades/vih-argentina-2025?utm_source=linkedin&utm_medium=social&utm_campaign=vih2025",
+      "permanent": false
+    },
+    {
+      "source": "/vih25-facebook",
+      "destination": "/novedades/vih-argentina-2025?utm_source=facebook&utm_medium=social&utm_campaign=vih2025",
+      "permanent": false
+    },
+    {
+      "source": "/vih25-instagram",
+      "destination": "/novedades/vih-argentina-2025?utm_source=instagram&utm_medium=social&utm_campaign=vih2025",
+      "permanent": false
+    },
+    {
+      "source": "/vih25-correo",
+      "destination": "/novedades/vih-argentina-2025?utm_source=correo&utm_medium=email&utm_campaign=vih2025",
+      "permanent": false
     }
   ]
 }
