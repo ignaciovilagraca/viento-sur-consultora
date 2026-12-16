@@ -4,6 +4,13 @@
 // destacado es opcional: la frase que muestra el recuadro de la portada (si falta, usa el resumen).
 export const novedades = [
   {
+    fecha: '2026-12-16',
+    titulo: 'VIH en Argentina: una tasa que no baja y un diagnóstico que sigue llegando tarde',
+    resumen: 'Una lectura crítica del Boletín N° 43 del Ministerio de Salud: lo que muestran diez años de datos y lo que la baja de 2025 no alcanza a explicar.',
+    enlace: '/novedades/vih-argentina-2025',
+    destacado: 'La tasa de diagnósticos de VIH no baja desde hace una década. Y casi la mitad de los diagnósticos sigue llegando tarde.',
+  },
+  {
     fecha: '2026-12-10',
     titulo: 'PrEP como política pública en América Latina: cómo incorporar el lenacapavir',
     resumen: 'La OMS recomienda el lenacapavir inyectable semestral como PrEP. Qué implica para los programas de la región y cómo acceder a través de la OPS.',
